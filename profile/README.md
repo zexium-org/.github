@@ -1,4 +1,4 @@
-# Zexero
+# Zexium
 
 ## NeoUtl
 
@@ -6,9 +6,9 @@ Linux / Windows で動作する、AviUtl ライクな動画編集ソフトです
 
 プレアルファ版（wgpu · egui 版）を公開しています。
 
-開発再開時に contixion · ngpu で書き直し、名称を「Zexero」に改める予定です。
+開発再開時に contixion · ngpu で書き直し、名称を「Zexium」に改める予定です。
 
-[公式サイト](https://neoutl.taisho-guy.org) · [リポジトリ](https://github.com/zexero/neoutl) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
+[公式サイト](https://neoutl.taisho-guy.org) · [リポジトリ](https://github.com/zexium-org/neoutl) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
 
 ## Madoka Launcher
 
@@ -18,7 +18,7 @@ Linux · Windows で動作する、ゆっくりMovieMaker 4 、AviUtl （ExEdit0
 
 アルファ版を公開しています。
 
-[公式サイト](https://madoka.taisho-guy.org) · [リポジトリ](https://github.com/zexero/madoka)
+[公式サイト](https://madoka.taisho-guy.org) · [リポジトリ](https://github.com/zexium-org/madoka)
 
 ## contixion
 
@@ -32,7 +32,7 @@ Slang 中心のネイティブ GPU API ラッパーです。
 
 wgpu の制限に囚われない、より柔軟なクレートを目指しています。
 
-[リポジトリ](https://github.com/zexero/ngpu)
+[リポジトリ](https://github.com/zexium-org/ngpu)
 
 ## Artisan Mod Loader
 
