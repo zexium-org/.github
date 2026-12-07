@@ -8,7 +8,7 @@ Linux / Windows で動作する、AviUtl ライクな動画編集ソフトです
 
 開発再開時に contixion · ngpu で書き直し、名称を「Zexero」に改める予定です。
 
-[公式サイト](https://neoutl.taisho-guy.org) · [リポジトリ](https://github.com/zexero/NeoUtl) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
+[公式サイト](https://neoutl.taisho-guy.org) · [リポジトリ](https://github.com/zexero/neoutl) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
 
 ## Madoka Launcher
 
@@ -18,7 +18,7 @@ Linux · Windows で動作する、ゆっくりMovieMaker 4 、AviUtl （ExEdit0
 
 アルファ版を公開しています。
 
-[公式サイト](https://madoka.taisho-guy.org) · [リポジトリ](https://github.com/zexero/Madoka-Launcher)
+[公式サイト](https://madoka.taisho-guy.org) · [リポジトリ](https://github.com/zexero/madoka)
 
 ## contixion
 
