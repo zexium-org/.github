@@ -1,14 +1,14 @@
 # Zexium
 
-## NeoUtl
+## Zexium
 
-Linux / Windows で動作する、AviUtl ライクな動画編集ソフトです。
+多機能・軽い・使いやすいことを目標とした動画編集ソフトです。
 
-プレアルファ版（wgpu · egui 版）を公開しています。
+Linux・Windows・macOS で動作します。
 
-開発再開時に contixion · ngpu で書き直し、名称を「Zexium」に改める予定です。
+旧称は「AviQtl」及び「NeoUtl」です。AviQtl をベースに、NeoUtl の成果を取り入れることを目標としています。
 
-[公式サイト](https://neoutl.taisho-guy.org) · [リポジトリ](https://github.com/zexium-org/neoutl) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
+[公式サイト](https://neoutl.taisho-guy.org) · [リポジトリ](https://github.com/zexium-org/zexium) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
 
 ## Madoka Launcher
 
