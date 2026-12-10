@@ -8,7 +8,7 @@ Linux・Windows・macOS で動作します。
 
 旧称は「AviQtl」及び「NeoUtl」です。AviQtl をベースに、NeoUtl の成果を取り入れることを目標としています。
 
-[公式サイト](https://about.zexium.org) · [リポジトリ](https://github.com/zexium-org/zexium) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
+[公式サイト](https://zexium.org) · [リポジトリ](https://github.com/zexium-org/zexium) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
 
 ## Madoka Launcher
 
@@ -18,7 +18,7 @@ Linux · Windows で動作する、ゆっくりMovieMaker 4 、AviUtl （ExEdit0
 
 アルファ版を公開しています。
 
-[公式サイト](https://madoka.zexium.org) · [リポジトリ](https://github.com/zexium-org/madoka)
+[公式サイト](https://zexium.org/madoka/) · [リポジトリ](https://github.com/zexium-org/madoka)
 
 ## contixion
 
