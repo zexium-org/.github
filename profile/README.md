@@ -24,7 +24,7 @@ Linux · Windows で動作する、ゆっくりMovieMaker 4 、AviUtl （ExEdit0
 
 大量の要素の高速描画に特化した、Adobe Spectrum 2 準拠の GUI クレートです。
 
-非公開で開発されています。NeoUtl の開発を再開すると同時に公開します。
+[リポジトリ](https://github.com/zexium-org/contixion)
 
 ## ngpu
 
