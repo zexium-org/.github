@@ -1,43 +1,45 @@
-# Zexium
-
 ## Zexium
 
-多機能・軽い・使いやすいことを目標とした動画編集ソフトです。
+A video editing software aims to be multi-functional, lightweight, and easy to use.
 
-Linux・Windows・macOS で動作します。
+It works on Linux, Windows, and macOS.
 
-旧称は「AviQtl」及び「NeoUtl」です。AviQtl をベースに、NeoUtl の成果を取り入れることを目標としています。
+Its previous names were "AviQtl" and "NeoUtl." The goal is to build upon AviQtl while incorporating developments from NeoUtl.
 
-[公式サイト](https://zexium.org) · [リポジトリ](https://github.com/zexium-org/zexium) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
+[Official Sites](https://zexium.org) · [Repo](https://github.com/zexium-org/zexium) · [Zulip](https://taisho-guy.zulipchat.com/join/lz2ljlwmnz2xridgihuprspg/)
 
 ## Madoka Launcher
 
-Linux · Windows で動作する、ゆっくりMovieMaker 4 、AviUtl （ExEdit0 · ExEdit2）向けのランチャーです。
+A launcher for ゆっくりMovieMaker 4 and AviUtl (ExEdit0 · ExEdit2) that runs on Linux, Windows, and macOS.
 
-各ソフトのインスタンスを複数管理、プラグインや拡張等のバージョンを管理することができます。
+You can manage multiple instances of each software program and manage versions of plugins and extensions.
 
-アルファ版を公開しています。
-
-[公式サイト](https://zexium.org/madoka/) · [リポジトリ](https://github.com/zexium-org/madoka)
-
-## contixion
-
-大量の要素の高速描画に特化した、Adobe Spectrum 2 準拠の GUI クレートです。
-
-[リポジトリ](https://github.com/zexium-org/contixion)
+[Official Sites](https://zexium.org/madoka/) · [Repo](https://github.com/zexium-org/madoka)
 
 ## ngpu
 
-Slang 中心のネイティブ GPU API ラッパーです。
+A Slang-centric native GPU API wrapper.
 
-wgpu の制限に囚われない、より柔軟なクレートを目指しています。
+It aim for a more flexible crate that is not constrained by the limitations of wGPU.
 
-[リポジトリ](https://github.com/zexium-org/ngpu)
+[Repo](https://github.com/zexium-org/ngpu)
+
+## ephekta
+
+Rendering, compositing, and effects layer between Zexium (Rust video editor) and ngpu.
+
+[Repo](https://github.com/zexium-org/ephekta)
+
+## contixion
+
+An Adobe Spectrum 2 compliant GUI crate specifically designed for high-speed rendering of large numbers of elements.
+
+[Repo](https://github.com/zexium-org/contixion)
 
 ## Artisan Mod Loader
 
-現在非公開で開発中の、AviUtl ExEdit2 、YMM4 を抽象化する API です。
+An API currently under development and not publicly available, which abstracts AviUtl ExEdit2 and YMM4.
 
-1度書けば複数のソフトで動作することを目標に開発しています。
+The goal of development is to create a program that works with multiple software programs once it's written.
 
-WebAssembly Interface Type により、様々な言語に同時に対応することができる予定です。
+The WebAssembly Interface Type will allow for simultaneous support of various languages.
